@@ -1,19 +1,36 @@
 ---
-title: "Stage volontaire au CBGP"
+title: "CBGP Internship"
 collection: entomologie
 type: "Coleoptera : Curculionidae"
 permalink: /entomologie/cbgp
-venue: "University 1, Department"
+venue: "CBGP"
 location: "Montpellier, France"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+At the Centre de Biologie pour la Gestion des Populations (CBGP : INRAE, CIRAD), I contributed to the referencement of weevil (Coleoptera : Curculionidae) collections. My work involved cataloguing, labelling and reorganising nearly 500 specimens, as well as gaining practical experience in beetle taxonomy, systematics and insect preparation techniques. I also developed a Python algorithm to automate specimen label generation. This internship provided valuable insight into integrative taxonomy, combining morphological, molecular and ecological evidence to build phylogenies.
 
-Heading 1
+*September 2025 - June 2025*
+
+
+Achievements
 ======
 
-Heading 2
+- Referenced 500 weevil specimens
+
+- Developed a Python script for automated generation of standardized specimen labels
+
+- Reorganising collections from three tribes (Cionini, Brachycerini and Rhamphini) using taxonomic reference catalogues.
+
+
+Skills acquired
 ======
 
-Heading 3
-======
+- Specimen preparation techniques including pinning, mounting and genitalia dissection
+
+- Moderate expertise in beetle taxonomy 
+
+- Introduction to research methods in systematics
+
+![weevil](/images/weevils/1.jpg)
+![weevil](/images/weevils/2.jpg)
+
