@@ -222,9 +222,9 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
+  entomologie:
     output: true
-    permalink: /:collection/:path/
+    permalink: /:entomologie/:path/
   publications:
     output: true
     permalink: /:collection/:path/
@@ -256,10 +256,10 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
+  # entomo
   - scope:
       path: ""
-      type: teaching
+      type: entomologie
     values:
       layout: single
       author_profile: true
