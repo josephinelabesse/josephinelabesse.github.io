@@ -9,11 +9,13 @@
 
 main:
     
-  - title: "Interests"
-    url: /interests/   
+   
     
   - title: "Entomology"
     url: /entomologie/    
+    
+  - title: "Interests"
+    url: /interests/
     
   - title: "CV"
     url: /cv/
