@@ -9,16 +9,16 @@
 
 main:
     
-   
+  - title: "Computing"
+    url: /computing/
+ 
     
   - title: "Collections"
     url: /entomologie/    
     
   - title: "Field"
-    url: /interests/
+    url: /field/
     
-  - title: "Computing"
-    url: /computing/
 
   - title: "CV"
     url: /cv/

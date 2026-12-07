@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: " "
-permalink: /interests/
+permalink: /field/
 author_profile: true
 redirect_from:
   - /resume
@@ -21,7 +21,6 @@ carousels:
     - image: /images/mountain/orthoptere.jpeg
     - image: /images/mountain/lepido.jpeg
     - image: /images/mountain/orthoptere_vert.jpeg
-    - image: /images/mountain/face.jpeg
   
   - images:
     - image: 
