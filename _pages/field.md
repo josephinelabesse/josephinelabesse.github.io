@@ -28,11 +28,6 @@ carousels:
 
 {% include base_path %}
 
-**Beyond my interests in bioinformatics, entomology and mathematics, I love spending time in the mountains!**
-
-
-<br>
-
 
 Internship at Cueillette des Sommets
 ======
