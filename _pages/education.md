@@ -27,8 +27,8 @@ Agronomy Engineer school
 - field experience
 
 
-<img src="/images/agro/net.jpeg" alt="net" width="100"/>
-<img src="/images/agro/tube.jpeg" alt="net" width="100"/>
+<img src="/images/agro/net.jpeg" alt="net" width="200"/>
+<img src="/images/agro/tube.jpeg" alt="net" width="200"/>
 
 
 <br>
