@@ -28,6 +28,8 @@ Agronomy Engineer school
 
 
 <img src="/images/agro/net.jpeg" alt="net" width="100"/>
+<img src="/images/agro/tube.jpeg" alt="net" width="100"/>
+
 
 <br>
 
