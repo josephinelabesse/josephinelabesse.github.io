@@ -36,3 +36,30 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+.entomologie-preview {
+  margin: 0 0 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.entomologie-preview h2 {
+  margin-bottom: 0.75rem;
+}
+
+.entomologie-preview__text {
+  font-size: 1.25em;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.entomologie-preview__details summary {
+  cursor: pointer;
+  font-weight: bold;
+  width: fit-content;
+  margin-bottom: 1rem;
+}
+
+.entomologie-preview__details[open] summary {
+  margin-bottom: 1.25rem;
+}

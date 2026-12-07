@@ -9,5 +9,19 @@ I have a particular interest in insect taxonomy and systematics, which I have ex
 {% include base_path %}
 
 {% for post in site.entomologie reversed %}
-  {% include archive-single.html show_date=false %}
+  <article class="entomologie-preview">
+    <h2>{{ post.title }}</h2>
+
+    {% if post.excerpt %}
+      <div class="entomologie-preview__text">{{ post.excerpt | markdownify }}</div>
+    {% endif %}
+
+    <details class="entomologie-preview__details">
+      <summary>Show more</summary>
+      <div class="entomologie-preview__content">
+        {% assign suite = post.content | split: "<!--more-->" | last %}
+        {{ suite | markdownify }}
+      </div>
+    </details>
+  </article>
 {% endfor %}
