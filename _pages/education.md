@@ -23,7 +23,7 @@ Agronomy Engineer school
 - Evolutionary ecology, population genetics and ecological modelling
 - Inferential statistics and statistical analysis using R
 - Interdisciplinary agronomic sciences
-- See [Computing skills](https://josephinelabesse.github.io/computing/#other-computing-skills) !
+- See [Computing skills](https://josephinelabesse.github.io/computing/#other-computing-skills)!
 
 <br>
 
