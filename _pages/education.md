@@ -12,7 +12,7 @@ Master’s in Systematics Evolution and Paleontology
 *2026 - Present*  
 *Muséum National d’Histoire Naturelle - Sorbonne Université, 75005 Paris*  
 
-
+<br>
 Agronomy Engineer school
 ======
 
@@ -24,7 +24,7 @@ Agronomy Engineer school
 - Interdisciplinary agronomic sciences
 - See [Computing skills](https://josephinelabesse.github.io/computing/#other-computing-skills) !
 
-
+<br>
 BCPST Preparatory Class
 ======
 
@@ -34,7 +34,7 @@ BCPST Preparatory Class
  - Mathematics
  - Field sessions in botany and geology
 
-
+<br>
 Baccalauréat - Highest Honours with Distinction
 ======
 *2020 - 2023*    
