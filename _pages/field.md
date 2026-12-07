@@ -35,6 +35,7 @@ Internship at Cueillette des Sommets
 As a part of my first year in agronomy engineering degree, I did a placement on the organic farm *la Cueillette des Sommets* in Chantelouve, Isère. Located near the Écrins National Park between 1,300 and 1,700 metres above sea level, the farm is specialised in berries and aromatic and medical plants.  
 
 *October 2025 + June 2026*  
+*Cueillette des Sommets*
 
 
 **Achievements**
