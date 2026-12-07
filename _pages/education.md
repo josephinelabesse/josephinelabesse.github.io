@@ -24,7 +24,7 @@ Agronomy Engineer school
 - Inferential statistics and statistical analysis using R
 - Interdisciplinary agronomic sciences
 - See [Computing skills](https://josephinelabesse.github.io/computing/#other-computing-skills)! 
-- field experience
+- Field experience
 
 
 <img src="/images/agro/net.jpeg" alt="net" width="200"/>

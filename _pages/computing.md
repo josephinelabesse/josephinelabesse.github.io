@@ -15,6 +15,8 @@ As part of an experimental project investigating the rising process of yeast-lea
 The objective was to automate the analysis of experimental photographs and obtain reliable measurements of dough expansion throughout the fermentation process.  
 
 
+
+
 *September 2024 - June 2025*  
 *Lycée Fermat*  
 
