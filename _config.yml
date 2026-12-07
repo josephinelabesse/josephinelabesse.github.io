@@ -222,6 +222,9 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
+  education:
+    output: true
+    permalink: /:education/:path/
   entomologie:
     output: true
     permalink: /:entomologie/:path/
@@ -265,6 +268,17 @@ defaults:
       author_profile: true
       share: false
       comments: true
+  
+  # education
+  - scope:
+      path: ""
+      type: education
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      comments: true
+
   # _publications
   - scope:
       path: ""
