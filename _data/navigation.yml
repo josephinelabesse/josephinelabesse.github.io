@@ -11,11 +11,14 @@ main:
     
    
     
-  - title: "Entomology"
+  - title: "Collections"
     url: /entomologie/    
     
-  - title: "Interests"
+  - title: "Field"
     url: /interests/
     
+  - title: "Computing"
+    url: /computing/
+
   - title: "CV"
     url: /cv/

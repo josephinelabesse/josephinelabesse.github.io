@@ -1,5 +1,5 @@
 ---
-title: "CBGP Internship"
+title: "CBGP internship"
 collection: entomologie
 type: "Coleoptera : Curculionidae"
 permalink: /entomologie/cbgp

@@ -7,7 +7,7 @@ venue: ""
 location: "Paris, France"
 ---
 
-In order to improve the preservation and accessibility of reference collections, I am cataloguing owlflies (Neuroptera : Myrmeleontidae : Ascalaphinae) MNHN collection alongside my Master's at the National Museum of Natural History. I will also digitalise type specimens.
+In order to improve the preservation and accessibility of reference collections, I am cataloguing owlflies (Neuroptera : Myrmeleontidae : Ascalaphinae) MNHN collection specimens alongside my Master's at the National Museum of Natural History. I will also digitalise type specimens.
 
 
 Lacewing Digital Library contribution
