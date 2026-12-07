@@ -26,8 +26,7 @@ Agronomy Engineer school
 - See [Computing skills](https://josephinelabesse.github.io/computing/#other-computing-skills)! 
 - field experience
 
-images/agro/net.jpeg
-![net](images/agro/net.jpeg)
+![net photo](images/agro/net.jpeg)
 
 <br>
 
