@@ -38,8 +38,8 @@ BCPST Preparatory Class
 
 *2023 - 2025*  
 *Lycée Fermat, 31000 Toulouse*  
- - Theoretical knowledge in Biology, Earth Sciences, Physics, Chemistry and
- - Mathematics
+ - Theoretical knowledge in Biology, Earth Sciences, Physics, Chemistry and Mathematics
+ - Adaptation and organisation skills
  - Field sessions in botany and geology
 
 <br>
