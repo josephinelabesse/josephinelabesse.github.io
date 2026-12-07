@@ -35,6 +35,17 @@ The objective was to automate the analysis of experimental photographs and obtai
 - Methodological Skills: Designing solutions adapted to specific experimental requirements and improving measurement accuracy.
 
 
-<br><br>
+<br>
+
+Other computing skills
+======
+*Acquired at l'Institut Agro Montpellier*
+
+- R: intermediate
+- QGIS: intermediate
+- SQL & database management systems: basic skills 
+- HTML & WordPress: basic skills
+
+<br>
 
 {% include base_path %}
