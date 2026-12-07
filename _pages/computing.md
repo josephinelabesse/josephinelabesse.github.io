@@ -17,7 +17,7 @@ The objective was to automate the analysis of experimental photographs and obtai
 
 *September 2024 - June 2025*  
 
-**Main Achievements**
+**Achievements**
 
 - Developed a custom Python program to convert photographs into binary images using OpenCV and NumPy.
 - Designed an image segmentation algorithm to identify the dough and distinguish it from the background.
@@ -25,7 +25,7 @@ The objective was to automate the analysis of experimental photographs and obtai
 - Extracted the dough's surface area from photographs taken at regular intervals and estimated its volume using a semi-spherical approximation.
 - Used Pandas and the OS module to organize and store experimental data in external files.
 
-**Skills Developed**
+**Skills acquired**
 
 - Programming: Python, algorithm development and problem-solving.
 - Image Processing: OpenCV, NumPy, image segmentation and binary image analysis.
@@ -34,6 +34,6 @@ The objective was to automate the analysis of experimental photographs and obtai
 - Methodological Skills: Designing solutions adapted to specific experimental requirements and improving measurement accuracy.
 
 
-<br><br><br><br><br><br><br><br><br><br><br>
+<br><br>
 
 {% include base_path %}

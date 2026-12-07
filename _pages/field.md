@@ -37,13 +37,13 @@ As a part of my first year in agronomy engineering degree, I did a placement on 
 *October 2025 + June 2026*  
 
 
-**Tasks performed:**
+**Achievements**
 - Harvesting berries and assisting jam processing
 - Preparing orders and assisting with stock management
 - Direct sales at local markets and activities in a farmers' shop
 - **Study project**: exploring ways to promote aronia berries, from harvesting to marketing, including a feasibility study on aronia-based energy bars
 
-**Skills acquired:**
+**Skills acquired**
 - Review and synthesis of scientific literature
 - Scientific communication and popularisation through consumer-oriented documentation
 - Practical skills in organic farming
