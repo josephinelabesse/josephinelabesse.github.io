@@ -16,7 +16,7 @@ The objective was to automate the analysis of experimental photographs and obtai
 
 
 *September 2024 - June 2025*  
-*Lycée Fermat*
+*Lycée Fermat*  
 
 **Achievements**
 
