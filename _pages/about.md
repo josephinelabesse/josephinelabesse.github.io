@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a master’s student in Systematics, Evolution and Paleontology at the French National Museum of Natural History (MNHN). Interested to understand how evolution shapes biological diversity, I aim to combine my interest in mathematics and bioinformatics to investigate phylogenetic inference in future academic research. My main taxonomic interest is entomology.
+I am a master’s student in Systematics, Evolution and Paleontology at the French National Museum of Natural History (MNHN). Interested in understanding how evolution shapes biological diversity, I aim to combine my interests in mathematics and bioinformatics to investigate phylogenetic inference through future academic research. My main taxonomic interest lies in entomology.
 
 
 
