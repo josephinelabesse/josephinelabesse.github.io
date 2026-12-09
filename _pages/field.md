@@ -47,8 +47,6 @@ As a part of my first year in agronomy engineering degree, I did a placement on 
 **Skills acquired**
 - Review and synthesis of scientific literature
 - Scientific communication and popularisation through consumer-oriented documentation
-- Practical skills in organic farming
-- Knowledge of medicinal and aromatic plants and soft fruits
 - Customer relations and direct sales
 
 
